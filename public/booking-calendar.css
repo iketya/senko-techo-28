@@ -1,0 +1,22 @@
+#my-calendar-section{scroll-margin-top:12px}
+#booking-day-label{margin:0;color:#223459;font-size:15px;line-height:1.5}
+#booking-add{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 13px;border:1px solid #bccce5;border-radius:7px;color:#244c9b;background:#f3f7ff;font-size:13px;font-weight:700;white-space:nowrap}
+#booking-add:hover{background:#e7efff}
+#booking-state{color:#526179;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+#booking-state:not(:empty){margin-top:9px}
+#booking-state .booking-login,#booking-state .booking-retry{display:inline-flex;align-items:center;min-height:32px;margin-left:6px;padding:0 2px;color:#284f9b;font-size:12px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+#booking-list{display:grid;gap:6px}
+#booking-list:not(:empty){margin-top:9px}
+.booking-empty{margin:0;color:#5b687c;font-size:12px}
+.booking-row{display:grid;grid-template-columns:minmax(44px,auto) 1fr auto;align-items:center;gap:9px;min-height:49px;width:100%;border:1px solid #d7e2df;border-radius:7px;padding:8px 10px;background:#f8fbfa;text-align:left}
+.booking-row:hover,.booking-row:focus-visible{background:#eef5f2}
+.booking-time{color:#236451;font:650 12px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.booking-copy{display:grid;min-width:0;gap:2px;color:#233552;overflow-wrap:anywhere}
+.booking-copy strong{font-size:13px;font-weight:650;line-height:1.5}
+.booking-company,.booking-count{color:#52675e;font-size:11px;line-height:1.5}
+.booking-arrow{font-size:20px;color:#657c70}
+.booking-deadlines{display:inline-flex;align-items:center;min-height:37px;margin-top:5px;padding:3px 0;color:#36589b;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.cal-grid .day.has-booking:before{content:"";width:5px;height:5px;border-radius:50%;position:absolute;bottom:1px;left:calc(50% - 2.5px);background:#268161}
+.cal-grid .day.with.has-booking:before{left:calc(50% + 2px)}
+.cal-grid .day.with.has-booking:after{left:calc(50% - 5px)}
+.cal-grid .day.sel.has-booking:before{background:#8ae5bf}

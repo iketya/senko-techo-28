@@ -1,0 +1,15 @@
+.privacy-main{max-width:760px;margin:0 auto;padding:32px 20px 65px;color:var(--ink);line-height:1.8}
+.privacy-main h1{font-size:clamp(1.6rem,5vw,2.25rem);margin:.4em 0}
+.privacy-main h2{font-size:1.23rem;margin:1.65em 0 .35em}
+.privacy-main p,.privacy-main ul{margin:.4em 0 .8em}
+.privacy-main ul{padding-left:1.4em}
+.privacy-main fieldset{display:grid;gap:1em;min-width:0;border:0;margin:0;padding:0}
+.privacy-main label{display:grid;gap:.25em;font-weight:650}
+.privacy-main select,.privacy-main input,.privacy-main textarea{font:inherit;color:inherit;background:white;padding:.6em;border:1px solid #8895a8;border-radius:7px;width:100%;max-width:100%;box-sizing:border-box}
+.privacy-main textarea{resize:vertical}
+.privacy-main button{justify-self:start}
+.privacy-main a,.es-notice a,.es-purpose a,.be-source a.privacy-link{color:#244db7;text-decoration:underline;text-underline-offset:3px}
+.es-notice{margin:12px 0 18px;line-height:1.7}
+.es-notice p{margin:.3em 0}
+.es-purpose{font-size:.88rem;line-height:1.6;margin:8px 0}
+#contact-status{overflow-wrap:anywhere}
